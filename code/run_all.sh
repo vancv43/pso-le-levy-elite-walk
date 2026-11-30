@@ -19,3 +19,7 @@ $PY si_bench_v3.py --out ../results/final_v3 --part a
 $PY si_bench_v3.py --out ../results/final_v3 --part b --datasets Wine,BreastCancer
 $PY si_bench_v3.py --out ../results/final_v3 --part b --datasets Digits
 $PY analyze_v3.py ../results
+$PY test_v4.py
+$PY si_bench_v4.py --out ../results/final_v4/raw --part ab --datasets Wine,BreastCancer
+$PY si_bench_v4.py --out ../results/final_v4/raw --part b --datasets Digits
+$PY analyze_v4.py ../results

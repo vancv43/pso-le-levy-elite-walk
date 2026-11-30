@@ -137,13 +137,24 @@ Holm-adjusted p of paired Wilcoxon tests over the 10 outer splits:
 | PSO-LE-gauss, CV fitness | 1.000 | 1.000 | 1.000 |
 | PSO-base, test accuracy | 1.000 | 0.293 | 1.000 |
 
+## Revision analyses (results/final_v4)
+
+The revision reran PSO-base and PSO-LE with extra counters; every error, cost and test accuracy matched the stored
+v3 records bit for bit. Every run used exactly 30,000 evaluations, and PSO-LE completed 954-963 swarm updates against
+999 for PSO-base. With equal swarm updates, and in a 2 x 2 x 2 factorial of inertia schedule, acceleration setting and
+walk, no walk effect survived Holm correction. Feature-selection split-level tests use the corrected resampled
+t-test of Nadeau and Bengio and are exploratory. `results/final_v4/supp/S_multiplicity.csv` lists every test with
+its family, family size, raw and Holm p. Protocol: `protocol/PREREG_V4.md`.
+
 ## Reproducing the results
 
 ```bash
 pip install -r requirements.txt
 cd code
 python test_v3.py                   # checks of functions, shifts, rotation and fold-local scaling
+python test_v4.py                   # v4 counters reproduce v3 bit for bit; NFE == B; cache counters
 python analyze_v3.py ../results     # recomputes results/final_v3/stats_v3.json from the saved runs (seconds)
+python analyze_v4.py ../results     # recomputes results/final_v4/stats_v4.json and the supplementary tables
 bash run_all.sh                     # full rerun of all experiments (several CPU hours)
 ```
 
@@ -152,6 +163,9 @@ bash run_all.sh                     # full rerun of all experiments (several CPU
 | `code/si_bench_v3.py` | optimizers (PSO, PSO-base, PSO-LE and ablations, GA, FA, GWO, WOA, HHO, BHHO), test functions, feature-selection objective, experiment drivers |
 | `code/test_v3.py` | correctness checks |
 | `code/analyze_v3.py` | all statistics reported in the paper |
+| `code/si_bench_v4.py` | v3 code plus counters, equal-update and factorial runs, reference selectors (review round 2) |
+| `code/test_v4.py` | checks of the v4 additions |
+| `code/analyze_v4.py` | statistics and supplementary tables of the revision |
 | `code/run_all.sh` | runs the experiments in paper order |
 
 ## Repository layout
@@ -161,6 +175,10 @@ code/                   experiment, test and analysis scripts
 results/final/          per-run errors of the baselines (30 runs per cell)
 results/final_v2/       per-run errors of tuned PSO and PSO-LE
 results/final_v3/       instrumented reruns, ablations, robustness sets, feature selection, statistics
+results/final_v4/raw/   revision reruns: diagnostics, equal swarm updates, factorial, reference selectors
+results/final_v4/supp/  supplementary tables S_multiplicity, S_robustness, S_function_quantiles,
+                        S_function_runs, S_fs_runs
+protocol/               dated analysis protocols PREREG_V2-V4, fixed before the corresponding runs
 results/tuning/         tuning grid and chosen settings for the test functions
 logs/                   run logs
 figures/                Figure 1 (PDF) and a PNG copy for this page

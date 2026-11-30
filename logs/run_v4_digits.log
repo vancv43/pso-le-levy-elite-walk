@@ -1,0 +1,14 @@
+[{"stream_name":"stdout","time":4.366894358,"data":"ENV {'python': '3.13.18', 'numpy': '2.1.3', 'scipy': '1.16.3', 'sklearn': '1.6.1', 'joblib': '1.6.0', 'cpus': 4, 'machine': 'x86_64', 'gauss_sigma': {1.3: 1.1381261543186592, 1.5: 0.9371830071049978}}\n"}
+,{"stream_name":"stdout","time":3371.759958521,"data":"B4 Digits|PSO-base          acc 0.9769 cost 0.0230 k 33.8 fits 7821\n"}
+,{"stream_name":"stdout","time":3371.760122257,"data":"B4 Digits|PSO-LE            acc 0.9766 cost 0.0233 k 33.9 fits 8160\n"}
+,{"stream_name":"stdout","time":3371.760351455,"data":"B4 Digits|Random            acc 0.9678 cost 0.0367 k 35.7 fits 10000\n"}
+,{"stream_name":"stdout","time":3371.760500377,"data":"B4 Digits|SFS               acc 0.9691 cost 0.0295 k 18.0 fits 10000\n"}
+,{"stream_name":"stdout","time":3371.760728197,"data":"B4 Digits|MI                acc 0.9819 cost 0.0278 k 40.8 fits 640\n"}
+,{"stream_name":"stdout","time":3371.760745029,"data":"B4 done in 3367s, 170 runs\n"}
+,{"stream_name":"stderr","time":3374.801937529,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3374.802009546,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3375.127388894,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3375.127454152,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3377.048942895,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3378.664113448,"data":"[NbConvertApp] Writing 633653 bytes to __results__.html\n"}
+]
