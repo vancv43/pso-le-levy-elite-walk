@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Adapted Particle Swarm Optimizer Using a Lévy-Guided Elite Walk: A Controlled Comparison with Swarm Algorithms"
+authors:
+  - family-names: Chau
+    given-names: Van Van
+    affiliation: "Posts and Telecommunications Institute of Technology, Vietnam; King Mongkut's University of Technology North Bangkok, Thailand"
+    orcid: "https://orcid.org/0009-0008-0325-6809"
+    email: vancv@ptit.edu.vn
+  - family-names: Meesad
+    given-names: Phayung
+    affiliation: "King Mongkut's University of Technology North Bangkok, Thailand"
+    orcid: "https://orcid.org/0000-0002-3742-6457"
+    email: phayung.m@itd.kmutnb.ac.th
+license: MIT
+repository-code: "https://github.com/vancv43/pso-le-levy-elite-walk"
