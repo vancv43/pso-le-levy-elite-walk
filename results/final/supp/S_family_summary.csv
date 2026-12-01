@@ -1,0 +1,31 @@
+task,family,family_size,tests,holm_significant,walk_or_PSO-LE_better,walk_or_PSO-LE_worse,min_p_holm
+functions,primary (confirmatory),8,8,2,0,2,3.769993782043457e-06
+functions,ablation PSO-LE-fixed (exploratory),8,8,0,0,0,0.11630412936210632
+functions,ablation PSO-LE-gauss (exploratory),8,8,0,0,0,0.14823584258556366
+functions,reflection (exploratory),8,8,3,1,2,7.37607479095459e-05
+functions,robustness shift1 (exploratory),8,8,1,0,1,7.450580596923828e-08
+functions,robustness shift2 (exploratory),8,8,1,0,1,0.006383180618286133
+functions,robustness D10 (exploratory),8,8,3,0,3,3.769993782043457e-06
+functions,robustness D50 (exploratory),8,8,2,1,1,0.032254353165626526
+functions,robustness rot (exploratory),7,7,1,0,1,0.00014558807015419006
+functions,equal swarm updates (exploratory),8,8,1,1,0,0.00063285231590271
+functions,PSO-LE vs other methods (exploratory),48,48,37,26,11,8.940696716308594e-08
+functions,Friedman over 8 methods (medians),1,1,1,0,0,0.00029120226584375056
+functions,factorial term C(inertia) (exploratory),8,8,7,0,0,1.14576755135352e-25
+functions,factorial term C(c) (exploratory),8,8,6,0,0,9.175981177720178e-122
+functions,factorial term C(walk) (exploratory),8,8,3,0,0,6.779472819768687e-07
+functions,factorial term C(inertia):C(c) (exploratory),8,8,8,0,0,3.756879833860123e-102
+functions,factorial term C(inertia):C(walk) (exploratory),8,8,2,0,0,5.867238316072866e-06
+functions,factorial term C(c):C(walk) (exploratory),8,8,2,0,0,1.1197736721718982e-06
+functions,factorial term C(inertia):C(c):C(walk) (exploratory),8,8,1,0,0,6.549938995365571e-11
+functions,walk within each base setting (exploratory),32,32,7,4,3,1.9669532775878906e-06
+feature selection,"PSO-LE vs PSO-base, cost (exploratory)",3,3,0,0,0,0.846640685357973
+feature selection,"PSO-LE vs PSO-base, test_acc (exploratory)",3,3,0,0,0,1.0
+feature selection,"PSO-LE vs PSO-LE-fixed, cost (exploratory)",3,3,0,0,0,1.0
+feature selection,"PSO-LE vs PSO-LE-fixed, test_acc (exploratory)",3,3,0,0,0,1.0
+feature selection,"PSO-LE vs PSO-LE-gauss, cost (exploratory)",3,3,0,0,0,1.0
+feature selection,"PSO-LE vs PSO-LE-gauss, test_acc (exploratory)",3,3,0,0,0,1.0
+feature selection,"PSO-LE vs PSO, cost (exploratory)",3,3,0,0,0,0.292485970070151
+feature selection,"PSO-LE vs PSO, test_acc (exploratory)",3,3,0,0,0,1.0
+feature selection,"PSO-LE vs Random, cost (exploratory)",3,3,2,2,0,7.005572439770193e-05
+feature selection,"PSO-LE vs Random, test_acc (exploratory)",3,3,0,0,0,0.3415532320484242

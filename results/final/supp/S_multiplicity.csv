@@ -1,0 +1,247 @@
+task,family,family_size,contrast,problem,outcome,p_raw,p_holm,direction
+functions,primary (confirmatory),8,PSO-LE vs PSO-base,Sphere,final error,2.0798295736312866e-05,0.00014558807015419006,PSO-LE higher
+functions,primary (confirmatory),8,PSO-LE vs PSO-base,Ellipsoid,final error,4.7124922275543213e-07,3.769993782043457e-06,PSO-LE higher
+functions,primary (confirmatory),8,PSO-LE vs PSO-base,Rosenbrock,final error,0.3598779272288084,1.0,PSO-LE lower
+functions,primary (confirmatory),8,PSO-LE vs PSO-base,Ackley,final error,0.07672121562063694,0.3333235438913107,PSO-LE higher
+functions,primary (confirmatory),8,PSO-LE vs PSO-base,Griewank,final error,0.06666470877826214,0.3333235438913107,PSO-LE higher
+functions,primary (confirmatory),8,PSO-LE vs PSO-base,Rastrigin,final error,0.9515264742076397,1.0,PSO-LE higher
+functions,primary (confirmatory),8,PSO-LE vs PSO-base,Schwefel,final error,0.052263347432017326,0.31358008459210396,PSO-LE lower
+functions,primary (confirmatory),8,PSO-LE vs PSO-base,Yang,final error,0.935398668050766,1.0,PSO-LE lower
+functions,ablation PSO-LE-fixed (exploratory),8,PSO-LE vs PSO-LE-fixed,Sphere,final error,0.9515264742076397,1.0,PSO-LE higher
+functions,ablation PSO-LE-fixed (exploratory),8,PSO-LE vs PSO-LE-fixed,Ellipsoid,final error,0.023410143330693245,0.16387100331485271,PSO-LE higher
+functions,ablation PSO-LE-fixed (exploratory),8,PSO-LE vs PSO-LE-fixed,Rosenbrock,final error,0.19092952087521553,1.0,PSO-LE lower
+functions,ablation PSO-LE-fixed (exploratory),8,PSO-LE vs PSO-LE-fixed,Ackley,final error,0.6701805889606476,1.0,PSO-LE lower
+functions,ablation PSO-LE-fixed (exploratory),8,PSO-LE vs PSO-LE-fixed,Griewank,final error,0.01453801617026329,0.11630412936210632,PSO-LE higher
+functions,ablation PSO-LE-fixed (exploratory),8,PSO-LE vs PSO-LE-fixed,Rastrigin,final error,0.308520769700408,1.0,PSO-LE lower
+functions,ablation PSO-LE-fixed (exploratory),8,PSO-LE vs PSO-LE-fixed,Schwefel,final error,0.8393927440047264,1.0,PSO-LE higher
+functions,ablation PSO-LE-fixed (exploratory),8,PSO-LE vs PSO-LE-fixed,Yang,final error,0.8871948085725307,1.0,PSO-LE lower
+functions,ablation PSO-LE-gauss (exploratory),8,PSO-LE vs PSO-LE-gauss,Sphere,final error,0.8393927440047264,1.0,PSO-LE lower
+functions,ablation PSO-LE-gauss (exploratory),8,PSO-LE vs PSO-LE-gauss,Ellipsoid,final error,0.23665234446525574,1.0,PSO-LE lower
+functions,ablation PSO-LE-gauss (exploratory),8,PSO-LE vs PSO-LE-gauss,Rosenbrock,final error,0.06989291124045849,0.4892503786832094,PSO-LE lower
+functions,ablation PSO-LE-gauss (exploratory),8,PSO-LE vs PSO-LE-gauss,Ackley,final error,0.5291051845997572,1.0,PSO-LE lower
+functions,ablation PSO-LE-gauss (exploratory),8,PSO-LE vs PSO-LE-gauss,Griewank,final error,0.018529480323195457,0.14823584258556366,PSO-LE higher
+functions,ablation PSO-LE-gauss (exploratory),8,PSO-LE vs PSO-LE-gauss,Rastrigin,final error,0.9032264724373817,1.0,PSO-LE lower
+functions,ablation PSO-LE-gauss (exploratory),8,PSO-LE vs PSO-LE-gauss,Schwefel,final error,0.09194962680339813,0.5516977608203888,PSO-LE higher
+functions,ablation PSO-LE-gauss (exploratory),8,PSO-LE vs PSO-LE-gauss,Yang,final error,0.6554384250193834,1.0,PSO-LE higher
+functions,reflection (exploratory),8,PSO-LE-reflect vs PSO-base-reflect,Sphere,final error,0.00018860027194023132,0.001131601631641388,PSO-LE higher
+functions,reflection (exploratory),8,PSO-LE-reflect vs PSO-base-reflect,Ellipsoid,final error,3.049522638320923e-05,0.0002134665846824646,PSO-LE higher
+functions,reflection (exploratory),8,PSO-LE-reflect vs PSO-base-reflect,Rosenbrock,final error,0.685047073289752,1.0,PSO-LE higher
+functions,reflection (exploratory),8,PSO-LE-reflect vs PSO-base-reflect,Ackley,final error,0.049710121005773544,0.24855060502886772,PSO-LE higher
+functions,reflection (exploratory),8,PSO-LE-reflect vs PSO-base-reflect,Griewank,final error,0.6120056137442589,1.0,PSO-LE lower
+functions,reflection (exploratory),8,PSO-LE-reflect vs PSO-base-reflect,Rastrigin,final error,0.9192965272814035,1.0,PSO-LE higher
+functions,reflection (exploratory),8,PSO-LE-reflect vs PSO-base-reflect,Schwefel,final error,9.220093488693237e-06,7.37607479095459e-05,PSO-LE lower
+functions,reflection (exploratory),8,PSO-LE-reflect vs PSO-base-reflect,Yang,final error,0.6120056137442589,1.0,PSO-LE higher
+functions,robustness shift1 (exploratory),8,PSO-LE vs PSO-base,Sphere,final error,9.313225746154785e-09,7.450580596923828e-08,PSO-LE higher
+functions,robustness shift1 (exploratory),8,PSO-LE vs PSO-base,Ellipsoid,final error,0.04048972204327583,0.242938332259655,PSO-LE higher
+functions,robustness shift1 (exploratory),8,PSO-LE vs PSO-base,Rosenbrock,final error,0.9838335812091827,1.0,PSO-LE lower
+functions,robustness shift1 (exploratory),8,PSO-LE vs PSO-base,Ackley,final error,0.5158484429121017,1.0,PSO-LE higher
+functions,robustness shift1 (exploratory),8,PSO-LE vs PSO-base,Griewank,final error,0.4161298982799053,1.0,PSO-LE higher
+functions,robustness shift1 (exploratory),8,PSO-LE vs PSO-base,Rastrigin,final error,1.0,1.0,PSO-LE lower
+functions,robustness shift1 (exploratory),8,PSO-LE vs PSO-base,Schwefel,final error,0.052263347432017326,0.26131673716008663,PSO-LE lower
+functions,robustness shift1 (exploratory),8,PSO-LE vs PSO-base,Yang,final error,0.024786051362752914,0.1735023595392704,PSO-LE higher
+functions,robustness shift2 (exploratory),8,PSO-LE vs PSO-base,Sphere,final error,0.0007978975772857666,0.006383180618286133,PSO-LE higher
+functions,robustness shift2 (exploratory),8,PSO-LE vs PSO-base,Ellipsoid,final error,0.008705463260412216,0.06093824282288551,PSO-LE higher
+functions,robustness shift2 (exploratory),8,PSO-LE vs PSO-base,Rosenbrock,final error,0.7921590935438871,1.0,PSO-LE higher
+functions,robustness shift2 (exploratory),8,PSO-LE vs PSO-base,Ackley,final error,0.15188691951334476,0.7594345975667238,PSO-LE higher
+functions,robustness shift2 (exploratory),8,PSO-LE vs PSO-base,Griewank,final error,0.39305018074810505,1.0,PSO-LE higher
+functions,robustness shift2 (exploratory),8,PSO-LE vs PSO-base,Rastrigin,final error,0.5158484429121017,1.0,PSO-LE lower
+functions,robustness shift2 (exploratory),8,PSO-LE vs PSO-base,Schwefel,final error,0.052263347432017326,0.31358008459210396,PSO-LE lower
+functions,robustness shift2 (exploratory),8,PSO-LE vs PSO-base,Yang,final error,0.4161298982799053,1.0,PSO-LE higher
+functions,robustness D10 (exploratory),8,PSO-LE vs PSO-base,Sphere,final error,4.7124922275543213e-07,3.769993782043457e-06,PSO-LE higher
+functions,robustness D10 (exploratory),8,PSO-LE vs PSO-base,Ellipsoid,final error,4.421919584274292e-06,3.0953437089920044e-05,PSO-LE higher
+functions,robustness D10 (exploratory),8,PSO-LE vs PSO-base,Rosenbrock,final error,0.6701805889606476,1.0,PSO-LE higher
+functions,robustness D10 (exploratory),8,PSO-LE vs PSO-base,Ackley,final error,0.0007296018302440643,0.004377610981464386,PSO-LE higher
+functions,robustness D10 (exploratory),8,PSO-LE vs PSO-base,Griewank,final error,0.7303419969975948,1.0,PSO-LE higher
+functions,robustness D10 (exploratory),8,PSO-LE vs PSO-base,Rastrigin,final error,0.8393927440047264,1.0,PSO-LE higher
+functions,robustness D10 (exploratory),8,PSO-LE vs PSO-base,Schwefel,final error,0.4898460879921913,1.0,PSO-LE higher
+functions,robustness D10 (exploratory),8,PSO-LE vs PSO-base,Yang,final error,0.4521643426269293,1.0,PSO-LE higher
+functions,robustness D50 (exploratory),8,PSO-LE vs PSO-base,Sphere,final error,0.03841841779649258,0.23051050677895546,PSO-LE higher
+functions,robustness D50 (exploratory),8,PSO-LE vs PSO-base,Ellipsoid,final error,0.3284698575735092,0.9854095727205276,PSO-LE higher
+functions,robustness D50 (exploratory),8,PSO-LE vs PSO-base,Rosenbrock,final error,0.19092952087521553,0.9546476043760777,PSO-LE lower
+functions,robustness D50 (exploratory),8,PSO-LE vs PSO-base,Ackley,final error,0.5425279382616282,1.0,PSO-LE higher
+functions,robustness D50 (exploratory),8,PSO-LE vs PSO-base,Griewank,final error,0.004031794145703316,0.032254353165626526,PSO-LE higher
+functions,robustness D50 (exploratory),8,PSO-LE vs PSO-base,Rastrigin,final error,0.5425279382616282,1.0,PSO-LE lower
+functions,robustness D50 (exploratory),8,PSO-LE vs PSO-base,Schwefel,final error,0.00466480478644371,0.03265363350510597,PSO-LE lower
+functions,robustness D50 (exploratory),8,PSO-LE vs PSO-base,Yang,final error,0.22855282202363014,0.9546476043760777,PSO-LE higher
+functions,robustness rot (exploratory),7,PSO-LE vs PSO-base,Sphere,final error,2.0798295736312866e-05,0.00014558807015419006,PSO-LE higher
+functions,robustness rot (exploratory),7,PSO-LE vs PSO-base,Ellipsoid,final error,0.7303419969975948,1.0,PSO-LE higher
+functions,robustness rot (exploratory),7,PSO-LE vs PSO-base,Rosenbrock,final error,0.4161298982799053,1.0,PSO-LE lower
+functions,robustness rot (exploratory),7,PSO-LE vs PSO-base,Ackley,final error,0.5425279382616282,1.0,PSO-LE higher
+functions,robustness rot (exploratory),7,PSO-LE vs PSO-base,Griewank,final error,0.09610157273709774,0.5766094364225864,PSO-LE higher
+functions,robustness rot (exploratory),7,PSO-LE vs PSO-base,Rastrigin,final error,0.9032264724373817,1.0,PSO-LE lower
+functions,robustness rot (exploratory),7,PSO-LE vs PSO-base,Yang,final error,0.22064675763249397,1.0,PSO-LE higher
+functions,equal swarm updates (exploratory),8,"PSO-LE vs PSO-base, 999 updates",Sphere,final error,1.0,1.0,PSO-LE lower
+functions,equal swarm updates (exploratory),8,"PSO-LE vs PSO-base, 999 updates",Ellipsoid,final error,0.39305018074810505,1.0,PSO-LE higher
+functions,equal swarm updates (exploratory),8,"PSO-LE vs PSO-base, 999 updates",Rosenbrock,final error,0.19807579927146435,0.9903789963573217,PSO-LE lower
+functions,equal swarm updates (exploratory),8,"PSO-LE vs PSO-base, 999 updates",Ackley,final error,0.02084985189139843,0.145948963239789,PSO-LE lower
+functions,equal swarm updates (exploratory),8,"PSO-LE vs PSO-base, 999 updates",Griewank,final error,0.9838335812091827,1.0,PSO-LE higher
+functions,equal swarm updates (exploratory),8,"PSO-LE vs PSO-base, 999 updates",Rastrigin,final error,0.15794767439365387,0.9476860463619232,PSO-LE lower
+functions,equal swarm updates (exploratory),8,"PSO-LE vs PSO-base, 999 updates",Schwefel,final error,7.910653948783875e-05,0.00063285231590271,PSO-LE lower
+functions,equal swarm updates (exploratory),8,"PSO-LE vs PSO-base, 999 updates",Yang,final error,0.2988441474735737,1.0,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs PSO,Sphere,final error,2.0798295736312866e-05,0.00045756250619888306,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs PSO,Ellipsoid,final error,4.7124922275543213e-07,1.2252479791641235e-05,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs PSO,Rosenbrock,final error,0.3598779272288084,1.0,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs PSO,Ackley,final error,0.07672121562063694,0.6904909405857325,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs PSO,Griewank,final error,0.06666470877826214,0.6666470877826214,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs PSO,Rastrigin,final error,0.9515264742076397,1.0,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs PSO,Schwefel,final error,0.052263347432017326,0.5748968217521906,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs PSO,Yang,final error,0.935398668050766,1.0,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GA,Sphere,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GA,Ellipsoid,final error,0.0020201820880174637,0.026262367144227028,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GA,Rosenbrock,final error,0.0007978975772857666,0.012766361236572266,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GA,Ackley,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GA,Griewank,final error,3.7904828786849976e-06,9.476207196712494e-05,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GA,Rastrigin,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GA,Schwefel,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GA,Yang,final error,0.00031275488436222076,0.005629587918519974,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs FA,Sphere,final error,0.0014574769884347916,0.021862154826521873,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs FA,Ellipsoid,final error,0.0020201820880174637,0.026262367144227028,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs FA,Rosenbrock,final error,0.6701805889606476,1.0,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs FA,Ackley,final error,3.855675458908081e-07,1.0410323739051819e-05,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs FA,Griewank,final error,3.5390257835388184e-08,1.0263174772262573e-06,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs FA,Rastrigin,final error,0.09610157273709774,0.7688125818967819,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs FA,Schwefel,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs FA,Yang,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GWO,Sphere,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GWO,Ellipsoid,final error,9.313225746154785e-09,2.8870999813079834e-07,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GWO,Rosenbrock,final error,7.910653948783875e-05,0.0016612373292446136,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GWO,Ackley,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GWO,Griewank,final error,3.7904828786849976e-06,9.476207196712494e-05,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GWO,Rastrigin,final error,0.40449450351297855,1.0,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GWO,Schwefel,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs GWO,Yang,final error,2.551823854446411e-07,7.145106792449951e-06,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs WOA,Sphere,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs WOA,Ellipsoid,final error,1.862645149230957e-08,5.587935447692871e-07,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs WOA,Rosenbrock,final error,0.0001528710126876831,0.003057420253753662,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs WOA,Ackley,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs WOA,Griewank,final error,3.7904828786849976e-06,9.476207196712494e-05,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs WOA,Rastrigin,final error,3.725290298461914e-09,1.1920928955078125e-07,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs WOA,Schwefel,final error,0.0005054883658885956,0.008593302220106125,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs WOA,Yang,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs HHO,Sphere,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs HHO,Ellipsoid,final error,0.0018640067428350449,0.026096094399690628,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs HHO,Rosenbrock,final error,0.0001528710126876831,0.003057420253753662,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs HHO,Ackley,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs HHO,Griewank,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs HHO,Rastrigin,final error,0.2621222734451294,1.0,PSO-LE lower
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs HHO,Schwefel,final error,1.862645149230957e-09,8.940696716308594e-08,PSO-LE higher
+functions,PSO-LE vs other methods (exploratory),48,PSO-LE vs HHO,Yang,final error,0.5698575973510742,1.0,PSO-LE higher
+functions,Friedman over 8 methods (medians),1,8 methods,8 functions,median error,0.00029120226584375056,0.00029120226584375056,
+functions,factorial term C(inertia) (exploratory),8,C(inertia),Sphere,log10 error,5.30187130731964e-11,2.65093565365982e-10,
+functions,factorial term C(inertia) (exploratory),8,C(inertia),Ellipsoid,log10 error,0.0001941482625197793,0.0005824447875593379,
+functions,factorial term C(inertia) (exploratory),8,C(inertia),Rosenbrock,log10 error,0.0009071319257429342,0.0018142638514858683,
+functions,factorial term C(inertia) (exploratory),8,C(inertia),Ackley,log10 error,6.88690697987302e-11,2.754762791949208e-10,
+functions,factorial term C(inertia) (exploratory),8,C(inertia),Griewank,log10 error,0.803854604360814,0.803854604360814,
+functions,factorial term C(inertia) (exploratory),8,C(inertia),Rastrigin,log10 error,1.4322094391919e-26,1.14576755135352e-25,
+functions,factorial term C(inertia) (exploratory),8,C(inertia),Schwefel,log10 error,1.4849493262619036e-20,1.0394645283833325e-19,
+functions,factorial term C(inertia) (exploratory),8,C(inertia),Yang,log10 error,1.8683607280745713e-18,1.1210164368447428e-17,
+functions,factorial term C(c) (exploratory),8,C(c),Sphere,log10 error,1.1469976472150222e-122,9.175981177720178e-122,
+functions,factorial term C(c) (exploratory),8,C(c),Ellipsoid,log10 error,2.8339066151363604e-63,1.9837346305954524e-62,
+functions,factorial term C(c) (exploratory),8,C(c),Rosenbrock,log10 error,2.2228448184842305e-05,8.891379273936922e-05,
+functions,factorial term C(c) (exploratory),8,C(c),Ackley,log10 error,0.7513905644689571,0.7513905644689571,
+functions,factorial term C(c) (exploratory),8,C(c),Griewank,log10 error,9.000439505207108e-15,4.5002197526035536e-14,
+functions,factorial term C(c) (exploratory),8,C(c),Rastrigin,log10 error,0.08565015651984323,0.17130031303968646,
+functions,factorial term C(c) (exploratory),8,C(c),Schwefel,log10 error,5.987487745053452e-05,0.00017962463235160356,
+functions,factorial term C(c) (exploratory),8,C(c),Yang,log10 error,2.6937640222110786e-30,1.6162584133266472e-29,
+functions,factorial term C(walk) (exploratory),8,C(walk),Sphere,log10 error,0.007025731709605274,0.042154390257631645,
+functions,factorial term C(walk) (exploratory),8,C(walk),Ellipsoid,log10 error,0.6351941912688706,1.0,
+functions,factorial term C(walk) (exploratory),8,C(walk),Rosenbrock,log10 error,0.46183872572298823,1.0,
+functions,factorial term C(walk) (exploratory),8,C(walk),Ackley,log10 error,0.003232886895332015,0.022630208267324106,
+functions,factorial term C(walk) (exploratory),8,C(walk),Griewank,log10 error,0.22992076018279087,1.0,
+functions,factorial term C(walk) (exploratory),8,C(walk),Rastrigin,log10 error,0.20802581798090894,1.0,
+functions,factorial term C(walk) (exploratory),8,C(walk),Schwefel,log10 error,8.474341024710859e-08,6.779472819768687e-07,
+functions,factorial term C(walk) (exploratory),8,C(walk),Yang,log10 error,0.39773726262693254,1.0,
+functions,factorial term C(inertia):C(c) (exploratory),8,C(inertia):C(c),Sphere,log10 error,4.696099792325154e-103,3.756879833860123e-102,
+functions,factorial term C(inertia):C(c) (exploratory),8,C(inertia):C(c),Ellipsoid,log10 error,4.696422946268344e-46,3.2874960623878406e-45,
+functions,factorial term C(inertia):C(c) (exploratory),8,C(inertia):C(c),Rosenbrock,log10 error,2.241200068044511e-07,4.482400136089022e-07,
+functions,factorial term C(inertia):C(c) (exploratory),8,C(inertia):C(c),Ackley,log10 error,1.859175937137395e-10,7.43670374854958e-10,
+functions,factorial term C(inertia):C(c) (exploratory),8,C(inertia):C(c),Griewank,log10 error,5.1873562330804804e-08,1.5562068699241441e-07,
+functions,factorial term C(inertia):C(c) (exploratory),8,C(inertia):C(c),Rastrigin,log10 error,3.5004707084902647e-13,1.7502353542451323e-12,
+functions,factorial term C(inertia):C(c) (exploratory),8,C(inertia):C(c),Schwefel,log10 error,0.00894550813372768,0.00894550813372768,
+functions,factorial term C(inertia):C(c) (exploratory),8,C(inertia):C(c),Yang,log10 error,7.438470801899717e-25,4.46308248113983e-24,
+functions,factorial term C(inertia):C(walk) (exploratory),8,C(inertia):C(walk),Sphere,log10 error,7.334047895091083e-07,5.867238316072866e-06,
+functions,factorial term C(inertia):C(walk) (exploratory),8,C(inertia):C(walk),Ellipsoid,log10 error,0.07581693216414405,0.4549015929848643,
+functions,factorial term C(inertia):C(walk) (exploratory),8,C(inertia):C(walk),Rosenbrock,log10 error,0.990203782967406,1.0,
+functions,factorial term C(inertia):C(walk) (exploratory),8,C(inertia):C(walk),Ackley,log10 error,0.006523039745778443,0.0456612782204491,
+functions,factorial term C(inertia):C(walk) (exploratory),8,C(inertia):C(walk),Griewank,log10 error,0.7595408949823343,1.0,
+functions,factorial term C(inertia):C(walk) (exploratory),8,C(inertia):C(walk),Rastrigin,log10 error,0.4175107892967904,1.0,
+functions,factorial term C(inertia):C(walk) (exploratory),8,C(inertia):C(walk),Schwefel,log10 error,0.5172104969738329,1.0,
+functions,factorial term C(inertia):C(walk) (exploratory),8,C(inertia):C(walk),Yang,log10 error,0.1950448432506368,0.9752242162531841,
+functions,factorial term C(c):C(walk) (exploratory),8,C(c):C(walk),Sphere,log10 error,1.3997170902148727e-07,1.1197736721718982e-06,
+functions,factorial term C(c):C(walk) (exploratory),8,C(c):C(walk),Ellipsoid,log10 error,0.09461934130811059,0.5677160478486636,
+functions,factorial term C(c):C(walk) (exploratory),8,C(c):C(walk),Rosenbrock,log10 error,0.5973185815506503,1.0,
+functions,factorial term C(c):C(walk) (exploratory),8,C(c):C(walk),Ackley,log10 error,0.000232183425945987,0.001625283981621909,
+functions,factorial term C(c):C(walk) (exploratory),8,C(c):C(walk),Griewank,log10 error,0.09990849258590703,0.5677160478486636,
+functions,factorial term C(c):C(walk) (exploratory),8,C(c):C(walk),Rastrigin,log10 error,0.2967072895277863,1.0,
+functions,factorial term C(c):C(walk) (exploratory),8,C(c):C(walk),Schwefel,log10 error,0.26304066646144336,1.0,
+functions,factorial term C(c):C(walk) (exploratory),8,C(c):C(walk),Yang,log10 error,0.2837239632150872,1.0,
+functions,factorial term C(inertia):C(c):C(walk) (exploratory),8,C(inertia):C(c):C(walk),Sphere,log10 error,8.187423744206964e-12,6.549938995365571e-11,
+functions,factorial term C(inertia):C(c):C(walk) (exploratory),8,C(inertia):C(c):C(walk),Ellipsoid,log10 error,0.008147926357886538,0.057035484505205764,
+functions,factorial term C(inertia):C(c):C(walk) (exploratory),8,C(inertia):C(c):C(walk),Rosenbrock,log10 error,0.5337077138254542,1.0,
+functions,factorial term C(inertia):C(c):C(walk) (exploratory),8,C(inertia):C(c):C(walk),Ackley,log10 error,0.03219450568945752,0.1931670341367451,
+functions,factorial term C(inertia):C(c):C(walk) (exploratory),8,C(inertia):C(c):C(walk),Griewank,log10 error,0.5477804727168247,1.0,
+functions,factorial term C(inertia):C(c):C(walk) (exploratory),8,C(inertia):C(c):C(walk),Rastrigin,log10 error,0.45614242181859066,1.0,
+functions,factorial term C(inertia):C(c):C(walk) (exploratory),8,C(inertia):C(c):C(walk),Schwefel,log10 error,0.46021900227319334,1.0,
+functions,factorial term C(inertia):C(c):C(walk) (exploratory),8,C(inertia):C(c):C(walk),Yang,log10 error,0.6467846357509034,1.0,
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-2.0",Sphere,final error,2.0798295736312866e-05,0.000623948872089386,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-1.49445",Sphere,final error,6.146728992462158e-08,1.9669532775878906e-06,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-2.0",Sphere,final error,0.08174184422056179,0.9973758030682802,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-1.49445",Sphere,final error,0.005008656769673739,0.12020776247216974,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-2.0",Ellipsoid,final error,4.7124922275543213e-07,1.4608725905418396e-05,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-1.49445",Ellipsoid,final error,7.910653948783875e-05,0.002214983105659485,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-2.0",Ellipsoid,final error,0.002560090273618698,0.06400225684046745,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-1.49445",Ellipsoid,final error,0.3811715864506616,1.0,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-2.0",Rosenbrock,final error,0.3598779272288084,1.0,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-1.49445",Rosenbrock,final error,0.17059839516878128,1.0,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-2.0",Rosenbrock,final error,0.022098854184150696,0.4198782294988632,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-1.49445",Rosenbrock,final error,0.04048972204327583,0.6478355526924133,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-2.0",Ackley,final error,0.07672121562063694,0.9973758030682802,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-1.49445",Ackley,final error,0.9032264724373817,1.0,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-2.0",Ackley,final error,0.0014326089528015902,0.03724783277284134,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-1.49445",Ackley,final error,0.000283263623714447,0.00764811784029007,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-2.0",Griewank,final error,0.06666470877826214,0.9333059228956699,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-1.49445",Griewank,final error,0.017453668639063835,0.36652704142034054,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-2.0",Griewank,final error,0.006732391536583077,0.15484500534141077,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-1.49445",Griewank,final error,0.7000329215079546,1.0,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-2.0",Rastrigin,final error,0.9515264742076397,1.0,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-1.49445",Rastrigin,final error,0.026228994131088257,0.44614892452955246,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-2.0",Rastrigin,final error,0.1641840822994709,1.0,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-1.49445",Rastrigin,final error,0.23861149139196747,1.0,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-2.0",Schwefel,final error,0.052263347432017326,0.7839502114802599,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-1.49445",Schwefel,final error,0.024786051362752914,0.44614892452955246,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-2.0",Schwefel,final error,0.007612137123942375,0.16746701672673225,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-1.49445",Schwefel,final error,6.621813018725804e-05,0.0019203257754304831,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-2.0",Yang,final error,0.935398668050766,1.0,walk lower
+functions,walk within each base setting (exploratory),32,"walk on vs off, lin-1.49445",Yang,final error,0.7303419969975948,1.0,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-2.0",Yang,final error,0.018970134910080243,0.3794026982016049,walk higher
+functions,walk within each base setting (exploratory),32,"walk on vs off, const-1.49445",Yang,final error,0.21041384431760835,1.0,walk higher
+feature selection,"PSO-LE vs PSO-base, cost (exploratory)",3,PSO-LE vs PSO-base,Wine,CV fitness,0.282213561785991,0.846640685357973,"PSO-LE better, mean difference -0.161 (x100)"
+feature selection,"PSO-LE vs PSO-base, cost (exploratory)",3,PSO-LE vs PSO-base,BreastCancer,CV fitness,0.486800739141112,0.973601478282224,"PSO-LE better, mean difference -0.043 (x100)"
+feature selection,"PSO-LE vs PSO-base, cost (exploratory)",3,PSO-LE vs PSO-base,Digits,CV fitness,0.7509170389755108,0.973601478282224,"PSO-LE better, mean difference -0.041 (x100)"
+feature selection,"PSO-LE vs PSO-base, test_acc (exploratory)",3,PSO-LE vs PSO-base,Wine,test accuracy,0.8293936575598203,1.0,"PSO-LE better, mean difference +0.185 (x100)"
+feature selection,"PSO-LE vs PSO-base, test_acc (exploratory)",3,PSO-LE vs PSO-base,BreastCancer,test accuracy,0.6629691798711457,1.0,"PSO-LE better, mean difference +0.164 (x100)"
+feature selection,"PSO-LE vs PSO-base, test_acc (exploratory)",3,PSO-LE vs PSO-base,Digits,test accuracy,0.5144230187914507,1.0,"PSO-LE worse, mean difference -0.137 (x100)"
+feature selection,"PSO-LE vs PSO-LE-fixed, cost (exploratory)",3,PSO-LE vs PSO-LE-fixed,Wine,CV fitness,0.6557972039706009,1.0,"PSO-LE worse, mean difference +0.014 (x100)"
+feature selection,"PSO-LE vs PSO-LE-fixed, cost (exploratory)",3,PSO-LE vs PSO-LE-fixed,BreastCancer,CV fitness,0.6195640738819665,1.0,"PSO-LE better, mean difference -0.026 (x100)"
+feature selection,"PSO-LE vs PSO-LE-fixed, cost (exploratory)",3,PSO-LE vs PSO-LE-fixed,Digits,CV fitness,0.7566729484512128,1.0,"PSO-LE better, mean difference -0.007 (x100)"
+feature selection,"PSO-LE vs PSO-LE-fixed, test_acc (exploratory)",3,PSO-LE vs PSO-LE-fixed,Wine,test accuracy,0.9999999999999974,1.0,"PSO-LE worse, mean difference -0.000 (x100)"
+feature selection,"PSO-LE vs PSO-LE-fixed, test_acc (exploratory)",3,PSO-LE vs PSO-LE-fixed,BreastCancer,test accuracy,0.6738356425771936,1.0,"PSO-LE better, mean difference +0.035 (x100)"
+feature selection,"PSO-LE vs PSO-LE-fixed, test_acc (exploratory)",3,PSO-LE vs PSO-LE-fixed,Digits,test accuracy,0.8827782037291427,1.0,"PSO-LE worse, mean difference -0.007 (x100)"
+feature selection,"PSO-LE vs PSO-LE-gauss, cost (exploratory)",3,PSO-LE vs PSO-LE-gauss,Wine,CV fitness,0.6094344617889957,1.0,"PSO-LE better, mean difference -0.074 (x100)"
+feature selection,"PSO-LE vs PSO-LE-gauss, cost (exploratory)",3,PSO-LE vs PSO-LE-gauss,BreastCancer,CV fitness,0.982344815635558,1.0,"PSO-LE better, mean difference -0.002 (x100)"
+feature selection,"PSO-LE vs PSO-LE-gauss, cost (exploratory)",3,PSO-LE vs PSO-LE-gauss,Digits,CV fitness,0.989651315569112,1.0,"PSO-LE better, mean difference -0.001 (x100)"
+feature selection,"PSO-LE vs PSO-LE-gauss, test_acc (exploratory)",3,PSO-LE vs PSO-LE-gauss,Wine,test accuracy,0.9706394542126213,1.0,"PSO-LE worse, mean difference -0.037 (x100)"
+feature selection,"PSO-LE vs PSO-LE-gauss, test_acc (exploratory)",3,PSO-LE vs PSO-LE-gauss,BreastCancer,test accuracy,0.8306445854720585,1.0,"PSO-LE better, mean difference +0.082 (x100)"
+feature selection,"PSO-LE vs PSO-LE-gauss, test_acc (exploratory)",3,PSO-LE vs PSO-LE-gauss,Digits,test accuracy,0.8403031179814558,1.0,"PSO-LE better, mean difference +0.041 (x100)"
+feature selection,"PSO-LE vs PSO, cost (exploratory)",3,PSO-LE vs PSO,Wine,CV fitness,0.12290952102337178,0.292485970070151,"PSO-LE better, mean difference -0.200 (x100)"
+feature selection,"PSO-LE vs PSO, cost (exploratory)",3,PSO-LE vs PSO,BreastCancer,CV fitness,0.09749532335671698,0.292485970070151,"PSO-LE better, mean difference -0.163 (x100)"
+feature selection,"PSO-LE vs PSO, cost (exploratory)",3,PSO-LE vs PSO,Digits,CV fitness,0.32708878362402943,0.32708878362402943,"PSO-LE better, mean difference -0.141 (x100)"
+feature selection,"PSO-LE vs PSO, test_acc (exploratory)",3,PSO-LE vs PSO,Wine,test accuracy,0.8550597640351073,1.0,"PSO-LE worse, mean difference -0.259 (x100)"
+feature selection,"PSO-LE vs PSO, test_acc (exploratory)",3,PSO-LE vs PSO,BreastCancer,test accuracy,0.7947579247805141,1.0,"PSO-LE better, mean difference +0.129 (x100)"
+feature selection,"PSO-LE vs PSO, test_acc (exploratory)",3,PSO-LE vs PSO,Digits,test accuracy,0.6727753110897907,1.0,"PSO-LE better, mean difference +0.115 (x100)"
+feature selection,"PSO-LE vs Random, cost (exploratory)",3,PSO-LE vs Random,Wine,CV fitness,0.5561308207720923,0.5561308207720923,"PSO-LE better, mean difference -0.178 (x100)"
+feature selection,"PSO-LE vs Random, cost (exploratory)",3,PSO-LE vs Random,BreastCancer,CV fitness,0.0023820603731965536,0.004764120746393107,"PSO-LE better, mean difference -0.385 (x100)"
+feature selection,"PSO-LE vs Random, cost (exploratory)",3,PSO-LE vs Random,Digits,CV fitness,2.335190813256731e-05,7.005572439770193e-05,"PSO-LE better, mean difference -1.154 (x100)"
+feature selection,"PSO-LE vs Random, test_acc (exploratory)",3,PSO-LE vs Random,Wine,test accuracy,0.8292859580933509,1.0,"PSO-LE worse, mean difference -0.222 (x100)"
+feature selection,"PSO-LE vs Random, test_acc (exploratory)",3,PSO-LE vs Random,BreastCancer,test accuracy,0.8455072541948108,1.0,"PSO-LE better, mean difference +0.105 (x100)"
+feature selection,"PSO-LE vs Random, test_acc (exploratory)",3,PSO-LE vs Random,Digits,test accuracy,0.11385107734947474,0.3415532320484242,"PSO-LE better, mean difference +0.515 (x100)"

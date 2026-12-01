@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper below."
-title: "Adapted Particle Swarm Optimizer Using a Lévy-Guided Elite Walk: A Controlled Comparison with Swarm Algorithms"
+title: "Improving Particle Swarm Optimization with a Lévy-Guided Elite Walk: A Controlled Comparison with Tuned Swarm Algorithms"
 authors:
   - family-names: Chau
     given-names: Van Van
