@@ -1,6 +1,6 @@
 # /*
-#  * Improving Particle Swarm Optimization with a Levy-Guided Elite Walk:
-#  * A Controlled Comparison with Tuned Swarm Algorithms
+#  * The Effect of a Levy-Guided Elite Walk on Particle Swarm Optimization:
+#  * Test Functions and Feature Selection
 #  *
 #  * Authors: Chau Van Van (1,2,*), Phayung Meesad (2,*)
 #  * (1) Faculty of Information Technology, Posts and Telecommunications Institute of Technology,
@@ -79,6 +79,15 @@ def q5(x):
 
 E = lambda key: np.array([v["err"] for v in A[key]])
 main = lambda f, a: E(f"main|main|{f}|{a}")
+# Methods whose runs are identical count once: tuning gave PSO the PSO-base setting, so PSO repeats PSO-base run by run.
+PSO_IS_BASE = all(np.array_equal(main(f, "PSO"), main(f, "PSO-base")) for f in FUN)
+MD = [a for a in M8 if not (a == "PSO" and PSO_IS_BASE)]
+
+
+def repeats_main(sn, f):
+    """True when a robustness case reproduces the primary runs of both methods (up to rounding), so it is no new evidence:
+    Schwefel is never shifted, and rotating Sphere about its optimum leaves every function value unchanged."""
+    return all(np.allclose(E(f"main|{sn}|{f}|{a}"), main(f, a), rtol=1e-12, atol=0) for a in ("PSO-LE", "PSO-base"))
 
 
 def contrast(rows_xy, family, size_label, contrast_name, full=False):
@@ -109,9 +118,11 @@ for ab in ("PSO-LE-fixed", "PSO-LE-gauss"):
                        f"PSO-LE vs {ab}")
 out["reflect"] = contrast([(f, main(f, "PSO-LE-reflect"), main(f, "PSO-base-reflect")) for f in FUN],
                           "reflection (exploratory)", 8, "PSO-LE-reflect vs PSO-base-reflect")
-out["robust"] = {}
+out["robust"] = {}; out["robust_repeats_main"] = []
 for sn in ("shift1", "shift2", "D10", "D50", "rot"):
     fl = [f for f in FUN if f"main|{sn}|{f}|PSO-LE" in A]
+    out["robust_repeats_main"] += [[sn, f] for f in fl if repeats_main(sn, f)]
+    fl = [f for f in fl if not repeats_main(sn, f)]
     out["robust"][sn] = contrast([(f, E(f"main|{sn}|{f}|PSO-LE"), E(f"main|{sn}|{f}|PSO-base")) for f in fl],
                                  f"robustness {sn} (exploratory)", len(fl), "PSO-LE vs PSO-base", full=True)
 eq = contrast([(f, E(f"iter|main|{f}|PSO-LE"), E(f"iter|main|{f}|PSO-base")) for f in FUN],
@@ -120,28 +131,28 @@ for r in eq:
     r["nfe_LE"] = float(np.mean([v["nfe"] for v in A[f"iter|main|{r['f']}|PSO-LE"]]))
 out["equal_updates"] = eq
 sec = []
-for a in ["PSO", "GA", "FA", "GWO", "WOA", "HHO"]:
+for a in [a for a in MD if a not in ("PSO-base", "PSO-LE")]:
     for f in FUN:
         x, y = main(f, "PSO-LE"), main(f, a)
         sec.append(dict(alg=a, f=f, p=sr(x, y), a12=a12(x, y), lower=bool(np.median(x - y) < 0)))
 for r, q in zip(sec, holm([r["p"] for r in sec])):
     r["p_holm"] = float(q)
-    fams.append(["functions", "PSO-LE vs other methods (exploratory)", 48, f"PSO-LE vs {r['alg']}", r["f"],
+    fams.append(["functions", "PSO-LE vs other methods (exploratory)", len(sec), f"PSO-LE vs {r['alg']}", r["f"],
                  "final error", r["p"], r["p_holm"], "PSO-LE lower" if r["lower"] else "PSO-LE higher"])
 out["secondary"] = sec
 
 
 def friedman(stat):
-    M = np.array([[stat(main(f, a)) for a in M8] for f in FUN])
+    M = np.array([[stat(main(f, a)) for a in MD] for f in FUN])
     rk = np.array([rankdata(r) for r in M])
     ch = friedmanchisquare(*M.T)
-    k, n = len(M8), len(FUN)
+    k, n = len(MD), len(FUN)
     cd = studentized_range.ppf(0.95, k, np.inf) / np.sqrt(2) * np.sqrt(k * (k + 1) / (6 * n))
-    return dict(chi2=float(ch.statistic), df=k - 1, p=float(ch.pvalue), ranks=dict(zip(M8, rk.mean(0).tolist())), cd=float(cd))
+    return dict(chi2=float(ch.statistic), df=k - 1, p=float(ch.pvalue), ranks=dict(zip(MD, rk.mean(0).tolist())), cd=float(cd))
 
 
 out["friedman_median"] = friedman(np.median); out["friedman_mean"] = friedman(np.mean)
-fams.append(["functions", "Friedman over 8 methods (medians)", 1, "8 methods", "8 functions", "median error",
+fams.append(["functions", f"Friedman over {len(MD)} methods (medians)", 1, f"{len(MD)} methods", "8 functions", "median error",
              out["friedman_median"]["p"], out["friedman_median"]["p"], ""])
 
 # factorial: inertia x c x walk, OLS on log10 error with run as block, type-II tests, Holm over functions per term

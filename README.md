@@ -2,7 +2,7 @@
 
 # PSO-LE: does a Lévy-guided elite walk help PSO?
 
-**Improving Particle Swarm Optimization with a Lévy-Guided Elite Walk: A Controlled Comparison with Tuned Swarm Algorithms**
+**The Effect of a Lévy-Guided Elite Walk on Particle Swarm Optimization: Test Functions and Feature Selection**
 
 Chau Van Van<sup>1,2,*</sup>, Phayung Meesad<sup>2,*</sup>
 
@@ -30,10 +30,12 @@ tuned with the same effort, so the comparison does not favor PSO-LE through its 
 2. **Separate random streams.** For run *r*, `SeedSequence(2027 + r)` is split into three generators: one for the
    initial population, shared by every method; one for the optimizer's own draws; one for the walk. PSO-LE and
    PSO-base therefore see identical swarm draws.
-3. **Exact budgets and full test accounting.** Every run stops at exactly the evaluation budget, and all 246
+3. **Exact budgets and full test accounting.** Every run stops at exactly the evaluation budget, and all 235
    statistical tests are listed with their family and Holm-adjusted p-value.
 
 The earlier rounds of this study, with their code and records, remain available under the tag `v2.0-review2`.
+Tag `v3.0-final` holds the same runs before the statistics were corrected on 2026-12-22; the correction is described in
+section 5 of `protocol/analysis_plan.md`.
 
 ## Method
 
@@ -78,20 +80,21 @@ Settings chosen by the tuning step (full grids and scores in `results/final/raw/
 All numbers below are written by `code/analyze.py` into `results/final/stats.json` and copied here by script.
 
 **Median final error over 30 runs, D = 30.** Mean rank from the Friedman test on medians:
-χ² = 27.33, p = 0.0003, Nemenyi CD = 3.71.
-PSO and PSO-base share the same setting after tuning, so their runs are identical.
+χ² = 24.75, p = 0.0004, Nemenyi CD = 3.18.
+PSO and PSO-base share the same setting after tuning, so their runs are identical and count as one method,
+shown as PSO-base.
 
-| Function | PSO | GA | FA | GWO | WOA | HHO | PSO-base | PSO-LE |
-|---|---|---|---|---|---|---|---|---|
-| Sphere | 3.70e-07 | 5.25e-03 | 1.36e-06 | 1.94e+00 | 5.28e-01 | 4.60e-02 | 3.70e-07 | 2.87e-06 |
-| Ellipsoid | 7.23e-06 | 6.37e-02 | 1.28e-02 | 1.86e+01 | 1.93e+01 | 3.40e+00 | 7.23e-06 | 3.86e-05 |
-| Rosenbrock | 2.73e+01 | 8.77e+01 | 2.81e+01 | 2.71e+02 | 1.70e+02 | 1.37e+02 | 2.73e+01 | 2.68e+01 |
-| Ackley | 5.41e-03 | 1.67e+00 | 5.39e-03 | 6.50e+00 | 1.55e+01 | 1.59e+01 | 5.41e-03 | 1.12e-02 |
-| Griewank | 1.41e-02 | 9.99e-01 | 7.61e-04 | 4.73e+00 | 3.04e+00 | 9.10e+01 | 1.41e-02 | 2.40e-02 |
-| Rastrigin | 5.17e+01 | 1.08e+01 | 4.08e+01 | 5.40e+01 | 1.33e+02 | 5.46e+01 | 5.17e+01 | 5.20e+01 |
-| Schwefel | 3.77e+03 | 1.55e+03 | 6.29e+03 | 6.30e+03 | 1.49e+03 | 8.55e-02 | 3.77e+03 | 3.42e+03 |
-| Yang | 1.08e-11 | 7.19e-12 | 4.21e-12 | 1.74e-10 | 8.53e-09 | 8.45e-12 | 1.08e-11 | 9.62e-12 |
-| Mean rank | 3.12 | 3.88 | 2.88 | 7.12 | 6.62 | 5.62 | 3.12 | 3.62 |
+| Function | GA | FA | GWO | WOA | HHO | PSO-base | PSO-LE |
+|---|---|---|---|---|---|---|---|
+| Sphere | 5.25e-03 | 1.36e-06 | 1.94e+00 | 5.28e-01 | 4.60e-02 | 3.70e-07 | 2.87e-06 |
+| Ellipsoid | 6.37e-02 | 1.28e-02 | 1.86e+01 | 1.93e+01 | 3.40e+00 | 7.23e-06 | 3.86e-05 |
+| Rosenbrock | 8.77e+01 | 2.81e+01 | 2.71e+02 | 1.70e+02 | 1.37e+02 | 2.73e+01 | 2.68e+01 |
+| Ackley | 1.67e+00 | 5.39e-03 | 6.50e+00 | 1.55e+01 | 1.59e+01 | 5.41e-03 | 1.12e-02 |
+| Griewank | 9.99e-01 | 7.61e-04 | 4.73e+00 | 3.04e+00 | 9.10e+01 | 1.41e-02 | 2.40e-02 |
+| Rastrigin | 1.08e+01 | 4.08e+01 | 5.40e+01 | 1.33e+02 | 5.46e+01 | 5.17e+01 | 5.20e+01 |
+| Schwefel | 1.55e+03 | 6.29e+03 | 6.30e+03 | 1.49e+03 | 8.55e-02 | 3.77e+03 | 3.42e+03 |
+| Yang | 7.19e-12 | 4.21e-12 | 1.74e-10 | 8.53e-09 | 8.45e-12 | 1.08e-11 | 9.62e-12 |
+| Mean rank | 3.25 | 2.38 | 6.12 | 5.75 | 4.88 | 2.62 | 3.00 |
 
 <div align="center">
 <img src="figures/png/fig2_convergence.png" width="100%">
@@ -114,7 +117,8 @@ A12 is the probability that PSO-LE ends lower.
 | Yang | 9.62e-12 | 1.08e-11 | 17 / 13 | 0.52 [0.38, 0.67] | 0.02 | 1.000 |
 
 **All test families.** Each family is Holm-corrected on its own. Every single test is in
-`results/final/supp/S_multiplicity.csv`.
+`results/final/supp/S_multiplicity.csv`. Three robustness cases repeat the primary runs and are left out: Schwefel for
+the two extra shifts, because it is never shifted, and Sphere under rotation, which does not change its values.
 
 | Task | Family | Tests | Holm-significant | PSO-LE or walk better | worse | Smallest Holm p |
 |---|---|---|---|---|---|---|
@@ -122,14 +126,14 @@ A12 is the probability that PSO-LE ends lower.
 | functions | ablation PSO-LE-fixed (exploratory) | 8 | 0 | 0 | 0 | 0.116 |
 | functions | ablation PSO-LE-gauss (exploratory) | 8 | 0 | 0 | 0 | 0.148 |
 | functions | reflection (exploratory) | 8 | 3 | 1 | 2 | < 0.001 |
-| functions | robustness shift1 (exploratory) | 8 | 1 | 0 | 1 | < 0.001 |
-| functions | robustness shift2 (exploratory) | 8 | 1 | 0 | 1 | 0.006 |
+| functions | robustness shift1 (exploratory) | 7 | 1 | 0 | 1 | < 0.001 |
+| functions | robustness shift2 (exploratory) | 7 | 1 | 0 | 1 | 0.006 |
 | functions | robustness D10 (exploratory) | 8 | 3 | 0 | 3 | < 0.001 |
 | functions | robustness D50 (exploratory) | 8 | 2 | 1 | 1 | 0.032 |
-| functions | robustness rot (exploratory) | 7 | 1 | 0 | 1 | < 0.001 |
+| functions | robustness rot (exploratory) | 6 | 0 | 0 | 0 | 0.577 |
 | functions | equal swarm updates (exploratory) | 8 | 1 | 1 | 0 | < 0.001 |
-| functions | PSO-LE vs other methods (exploratory) | 48 | 37 | 26 | 11 | < 0.001 |
-| functions | Friedman over 8 methods (medians) | 1 | 1 | 0 | 0 | < 0.001 |
+| functions | PSO-LE vs other methods (exploratory) | 40 | 35 | 26 | 9 | < 0.001 |
+| functions | Friedman over 7 methods (medians) | 1 | 1 | 0 | 0 | < 0.001 |
 | functions | factorial term C(inertia) (exploratory) | 8 | 7 | 0 | 0 | < 0.001 |
 | functions | factorial term C(c) (exploratory) | 8 | 6 | 0 | 0 | < 0.001 |
 | functions | factorial term C(walk) (exploratory) | 8 | 3 | 0 | 0 | < 0.001 |
@@ -205,7 +209,7 @@ The stored runs were produced with Python 3.13, NumPy 2.1.3, SciPy 1.16.3, sciki
 
 ```
 code/                         experiment, statistics and test scripts
-protocol/analysis_plan.md     analysis plan, fixed before the final runs
+protocol/analysis_plan.md     analysis plan, fixed before the final runs; section 5 is a later correction
 protocol/earlier_rounds/      plans of the earlier rounds
 results/final/raw/            per-run records: functions.json, fs_*.json, tune_*.json, env.json
 results/final/stats.json      all statistics
@@ -226,7 +230,7 @@ embedded in `psole_bench.py` with an MD5 check, so no download is needed. The co
 
 ```bibtex
 @inproceedings{chau2027psole,
-  title     = {Improving Particle Swarm Optimization with a Lévy-Guided Elite Walk: A Controlled Comparison with Tuned Swarm Algorithms},
+  title     = {The Effect of a Lévy-Guided Elite Walk on Particle Swarm Optimization: Test Functions and Feature Selection},
   author    = {Chau, Van Van and Meesad, Phayung},
   booktitle = {Proceedings of the International Conference on Computing and Information Technology (IC2IT 2027)},
   publisher = {Springer},

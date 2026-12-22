@@ -3,14 +3,14 @@ functions,primary (confirmatory),8,8,2,0,2,3.769993782043457e-06
 functions,ablation PSO-LE-fixed (exploratory),8,8,0,0,0,0.11630412936210632
 functions,ablation PSO-LE-gauss (exploratory),8,8,0,0,0,0.14823584258556366
 functions,reflection (exploratory),8,8,3,1,2,7.37607479095459e-05
-functions,robustness shift1 (exploratory),8,8,1,0,1,7.450580596923828e-08
-functions,robustness shift2 (exploratory),8,8,1,0,1,0.006383180618286133
+functions,robustness shift1 (exploratory),7,7,1,0,1,6.51925802230835e-08
+functions,robustness shift2 (exploratory),7,7,1,0,1,0.005585283041000366
 functions,robustness D10 (exploratory),8,8,3,0,3,3.769993782043457e-06
 functions,robustness D50 (exploratory),8,8,2,1,1,0.032254353165626526
-functions,robustness rot (exploratory),7,7,1,0,1,0.00014558807015419006
+functions,robustness rot (exploratory),6,6,0,0,0,0.5766094364225864
 functions,equal swarm updates (exploratory),8,8,1,1,0,0.00063285231590271
-functions,PSO-LE vs other methods (exploratory),48,48,37,26,11,8.940696716308594e-08
-functions,Friedman over 8 methods (medians),1,1,1,0,0,0.00029120226584375056
+functions,PSO-LE vs other methods (exploratory),40,40,35,26,9,7.450580596923828e-08
+functions,Friedman over 7 methods (medians),1,1,1,0,0,0.00037982567775596325
 functions,factorial term C(inertia) (exploratory),8,8,7,0,0,1.14576755135352e-25
 functions,factorial term C(c) (exploratory),8,8,6,0,0,9.175981177720178e-122
 functions,factorial term C(walk) (exploratory),8,8,3,0,0,6.779472819768687e-07

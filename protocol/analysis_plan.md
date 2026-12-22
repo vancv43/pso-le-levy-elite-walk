@@ -42,3 +42,12 @@ Holm within each family (ablations, reflection, each robustness set, equal updat
 other method, feature selection). Friedman over the 8 methods on the functions with Nemenyi CD (descriptive ranks also
 given). Feature selection: Nadeau-Bengio corrected resampled t-test on split means (n = 10, 0.3/0.7), descriptive mean
 ranks over the three datasets. Every test with family, size, raw and Holm p is written to S_multiplicity.csv.
+
+## 5. Correction to the statistics, 2026-12-22 (after the runs; no run was repeated or changed)
+A check of the finished analysis found repeated evidence, which is now counted once.
+- Tuning gave PSO the PSO-base setting, so the two share every run on the functions. The Friedman test and the family
+  "PSO-LE vs other methods" now use the 7 distinct methods instead of 8 (40 tests instead of 48).
+- Three robustness cases reproduce the primary runs and were left out: Schwefel for both extra shifts (it is never
+  shifted) and Sphere under rotation (rotation about the optimum does not change its values). 36 tests remain of 39.
+Holm correction was recomputed within the smaller families. The pairs separated by the Nemenyi critical difference and
+every Holm decision on the remaining tests are the same as before. The files before this correction are in release v3.0-final.

@@ -1,6 +1,6 @@
 # /*
-#  * Improving Particle Swarm Optimization with a Levy-Guided Elite Walk:
-#  * A Controlled Comparison with Tuned Swarm Algorithms
+#  * The Effect of a Levy-Guided Elite Walk on Particle Swarm Optimization:
+#  * Test Functions and Feature Selection
 #  *
 #  * Authors: Chau Van Van (1,2,*), Phayung Meesad (2,*)
 #  * (1) Faculty of Information Technology, Posts and Telecommunications Institute of Technology,
